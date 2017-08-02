@@ -1,5 +1,5 @@
 # Getting started
-* Hello world
+* [Hello world](https://github.com/BlackGad/PS.Build.Nuget/wiki/Hello-World)
 
 # References
 * [Dependant projects debugging](https://github.com/BlackGad/PS.Build.Nuget/wiki/Dependant-projects-debugging)
