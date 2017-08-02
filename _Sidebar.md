@@ -34,4 +34,4 @@ NugetBuild
 NugetDebugSubstitution
 
 # Service extensions
-Macro resolver service extensions
+[Macro resolver service extensions](https://github.com/BlackGad/PS.Build.Nuget/wiki/Macro-resolver-service-extensions)
