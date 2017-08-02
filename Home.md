@@ -9,17 +9,19 @@
 * [Nuspec specification](https://docs.microsoft.com/en-us/nuget/schema/nuspec)
 
 # Adaptations
-* Nuget
-* NugetAuthor
-* NugetOwner
-* NugetFrameworkReference
-* NugetPackageAssemblyReference
-* NugetPackageDependency
-* NugetPackageDependenciesFromConfiguration
-* NugetPackageDependenciesFilter
-* NugetFiles
-* NugetFilesFromTarget
-* NugetFilesFilter
-* NugetBuild
-* NugetDebugSubstitution
+* NuGet package declarations
+    * Nuget
+    * NugetAuthor
+    * NugetOwner
+    * NugetFrameworkReference
+    * NugetPackageAssemblyReference
+    * NugetPackageDependency
+    * NugetPackageDependenciesFromConfiguration
+    * NugetPackageDependenciesFilter
+    * NugetFiles
+    * NugetFilesFromTarget
+    * NugetFilesFilter
+* NuGet package commands
+    * NugetBuild
+    * NugetDebugSubstitution
 
