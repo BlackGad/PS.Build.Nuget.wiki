@@ -23,6 +23,3 @@
 * NugetBuild
 * NugetDebugSubstitution
 
-# Service extensions
-
-
