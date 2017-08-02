@@ -5,15 +5,15 @@
 * Add reference to [PS.Build.Tasks](https://www.nuget.org/packages/PS.Build.Tasks/) nuget package to project. This step will enable build adaptation engine in this project
 * Compile project and get errors:
 ```
-1>D:\Projects\NugetAdaptationExample\packages\ps.build.tasks.1.18.0\build\PS.Build.Tasks.targets(26,3): error : Package build failed. Details: Authors is required.
-1>D:\Projects\NugetAdaptationExample\packages\ps.build.tasks.1.18.0\build\PS.Build.Tasks.targets(26,3): error : Description is required.
+1><Solution directory>\packages\ps.build.tasks.1.18.0\build\PS.Build.Tasks.targets(26,3): error : Package build failed. Details: Authors is required.
+1><Solution directory>\packages\ps.build.tasks.1.18.0\build\PS.Build.Tasks.targets(26,3): error : Description is required.
 ```
 * Finally setup [AssemblyDescriptionAttribute](https://msdn.microsoft.com/en-us/library/system.reflection.assemblydescriptionattribute(v=vs.110).aspx) and [AssemblyCompanyAttribute](https://msdn.microsoft.com/en-us/library/system.reflection.assemblycompanyattribute(v=vs.110).aspx)
 * Compile project. Output must contain something like this:
 ```
 1>  Adaptation: PS.Build.Nuget.Attributes.NugetBuildAttribute(null)
 1>  Building nuget package
-1>    Target directory: D:\Projects\NugetAdaptationExample\NugetAdaptationExample\bin\Debug\
+1>    Target directory: <Solution directory>\NugetAdaptationExample\bin\Debug\
 1>    ID: NugetAdaptationExample
 1>    Version: 1.0.0.0
 1>    Copyright: Copyright ©  2017
@@ -29,7 +29,7 @@
 1>    Package dependencies: None
 1>    Package files: 
 1>      Group: lib\net461
-1>        + File: D:\Projects\NugetAdaptationExample\NugetAdaptationExample\bin\Debug\NugetAdaptationExample.dll
+1>        + File: <Solution directory>\NugetAdaptationExample\bin\Debug\NugetAdaptationExample.dll
 1>    Package successfully created
 ```
-* Check ```D:\Projects\NugetAdaptationExample\NugetAdaptationExample\bin\Debug\NugetAdaptationExample.1.0.0.0.nupkg``` package 
+* Check ```<Solution directory>\NugetAdaptationExample\bin\Debug\NugetAdaptationExample.1.0.0.0.nupkg``` package 
