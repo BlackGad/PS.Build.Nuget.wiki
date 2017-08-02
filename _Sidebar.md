@@ -6,5 +6,20 @@
 # References
 [Dependant projects debugging](https://github.com/BlackGad/PS.Build.Nuget/wiki/Dependant-projects-debugging)
 
+# Adaptations
+Nuget
+NugetAuthor
+NugetOwner
+NugetFrameworkReference
+NugetPackageAssemblyReference
+NugetPackageDependency
+NugetPackageDependenciesFromConfiguration
+NugetPackageDependenciesFilter
+NugetFiles
+NugetFilesFromTarget
+NugetFilesFilter
+NugetBuild
+NugetDebugSubstitution
+
 # Service extensions
 Macro resolver service extensions
