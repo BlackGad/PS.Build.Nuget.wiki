@@ -9,7 +9,7 @@
 * [Nuspec specification](https://docs.microsoft.com/en-us/nuget/schema/nuspec)
 
 # Adaptations
-* NuGet package declarations
+* NuGet package properties declaration
     * Nuget
     * NugetAuthor
     * NugetOwner
@@ -21,7 +21,7 @@
     * NugetFiles
     * NugetFilesFromTarget
     * NugetFilesFilter
-* NuGet package commands
+* Commands
     * NugetBuild
     * NugetDebugSubstitution
 
