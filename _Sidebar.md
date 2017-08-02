@@ -8,17 +8,29 @@
 
 # Adaptations
 Nuget
+
 NugetAuthor
+
 NugetOwner
+
 NugetFrameworkReference
+
 NugetPackageAssemblyReference
+
 NugetPackageDependency
+
 NugetPackageDependenciesFromConfiguration
+
 NugetPackageDependenciesFilter
+
 NugetFiles
+
 NugetFilesFromTarget
+
 NugetFilesFilter
+
 NugetBuild
+
 NugetDebugSubstitution
 
 # Service extensions
