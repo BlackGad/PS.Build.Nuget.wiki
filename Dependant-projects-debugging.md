@@ -31,4 +31,4 @@ If so change them to
 ```
 
 # Limitations
-* This will work not work for ```content``` files.
+* This will not work for ```content``` files.
