@@ -3,7 +3,7 @@
 
 # References
 * [NuGet package properties](https://github.com/BlackGad/PS.Build.Nuget/wiki/NuGet-package-properties)
-* Package build
+* [Package build](https://github.com/BlackGad/PS.Build.Nuget/wiki/Package-build)
 * [Macro resolver service extensions](https://github.com/BlackGad/PS.Build.Nuget/wiki/Macro-resolver-service-extensions)
 * [Dependant projects debugging](https://github.com/BlackGad/PS.Build.Nuget/wiki/Dependant-projects-debugging)
 
