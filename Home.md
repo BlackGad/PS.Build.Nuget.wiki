@@ -2,7 +2,7 @@
 * [Hello world](https://github.com/BlackGad/PS.Build.Nuget/wiki/Hello-World)
 
 # References
-* NuGet package properties
+* [NuGet package properties](https://github.com/BlackGad/PS.Build.Nuget/wiki/NuGet-package-properties)
 * Package build
 * [Macro resolver service extensions](https://github.com/BlackGad/PS.Build.Nuget/wiki/Macro-resolver-service-extensions)
 * [Dependant projects debugging](https://github.com/BlackGad/PS.Build.Nuget/wiki/Dependant-projects-debugging)
