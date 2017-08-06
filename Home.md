@@ -8,20 +8,9 @@
 * [PS.Build toolchain](https://github.com/BlackGad/PS.Build)
 * [Nuspec specification](https://docs.microsoft.com/en-us/nuget/schema/nuspec)
 
-# Adaptations
+# Adaptation attributes
 * NuGet package properties declaration
-    * Nuget
-    * NugetAuthor
-    * NugetOwner
-    * NugetFrameworkReference
-    * NugetPackageAssemblyReference
-    * NugetPackageDependency
-    * NugetPackageDependenciesFromConfiguration
-    * NugetPackageDependenciesFilter
-    * NugetFiles
-    * NugetFilesFromTarget
-    * NugetFilesFilter
-* Commands
-    * NugetBuild
-    * NugetDebugSubstitution
+* Nuget commands
+    * Build package
+    * Debug substitution
 
