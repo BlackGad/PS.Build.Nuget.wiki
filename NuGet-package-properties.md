@@ -23,3 +23,6 @@ serviceable      | ```[assembly: Nuget(Serviceable = true)]```
 minClientVersion | ```[assembly: Nuget(MinClientVersion = "3.0")]```
 packageTypes     | **Not supported yet**
 dependencies     | ```[assembly: NugetPackageDependency("DependencyPackageID", "[1.0,)", "net452")]``` <br> ```[assembly: NugetPackageDependenciesFromConfiguration(AllDependenciesForAnyFramework = true)]``` <br> ```[assembly: NugetPackageDependenciesFilter("DependencyPackageIDMask*")]```
+frameworkAssemblies | ```[assembly: NugetFrameworkReference("System.IO", "net452")]```
+references       | ```[assembly: NugetPackageAssemblyReference("Package.dll", "net452")]```
+contentFiles     | **Not supported yet**
