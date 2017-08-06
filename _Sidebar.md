@@ -4,39 +4,17 @@
 [Hello world](https://github.com/BlackGad/PS.Build.Nuget/wiki/Hello-World)
 
 # References
-[Dependant projects debugging](https://github.com/BlackGad/PS.Build.Nuget/wiki/Dependant-projects-debugging)
+[NuGet package properties](https://github.com/BlackGad/PS.Build.Nuget/wiki/NuGet-package-properties)
 
-[PS.Build Macro resolver service](https://github.com/BlackGad/PS.Build/wiki/Macro-resolver-service)
+Package build
 
 [Macro resolver service extensions](https://github.com/BlackGad/PS.Build.Nuget/wiki/Macro-resolver-service-extensions)
 
-[PS.Build toolchain](https://github.com/BlackGad/PS.Build)
+[Dependant projects debugging](https://github.com/BlackGad/PS.Build.Nuget/wiki/Dependant-projects-debugging)
 
+# Useful links
 [Nuspec specification](https://docs.microsoft.com/en-us/nuget/schema/nuspec)
 
-# Adaptations
-Nuget
+[PS.Build toolchain](https://github.com/BlackGad/PS.Build)
 
-NugetAuthor
-
-NugetOwner
-
-NugetFrameworkReference
-
-NugetPackageAssemblyReference
-
-NugetPackageDependency
-
-NugetPackageDependenciesFromConfiguration
-
-NugetPackageDependenciesFilter
-
-NugetFiles
-
-NugetFilesFromTarget
-
-NugetFilesFilter
-
-NugetBuild
-
-NugetDebugSubstitution
+[PS.Build Macro resolver service](https://github.com/BlackGad/PS.Build/wiki/Macro-resolver-service)
