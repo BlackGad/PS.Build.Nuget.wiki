@@ -1,0 +1,20 @@
+Accordingly to [nuspec reference](https://docs.microsoft.com/en-us/nuget/schema/nuspec)
+
+![nuspec](https://docs.microsoft.com/en-us/nuget/schema/media/schemaexplorer.png)
+
+Property        | Attribute
+----------------|-----------
+**version**     | ```[assembly: Nuget(Version = "1.0")]```
+**description** | ```[assembly: Nuget(Description = "Package description")]```
+**authors**     | ```[assembly: NugetAuthor("Owner name", isOwner: false)]```
+title           | ```[assembly: Nuget(Title = "Package title")]```
+owners          | ```[assembly: NugetOwner("Owner name")]``` or ```[assembly: NugetAuthor("Owner name", isOwner: true)]```
+projectUrl      | ```[assembly: Nuget(ProjectUrl = "https://url.com")]```
+licenseUrl      | ```[assembly: Nuget(LicenseUrl = "https://url.com/license.txt")]```
+iconUrl         | ```[assembly: Nuget(IconUrl = "https://url.com/icon.ico")]```
+requireLicenseAcceptance | ```[assembly: Nuget(RequireLicenseAcceptance = true)]```
+developmentDependency | ```[assembly: Nuget(DevelopmentDependency = true)]```
+summary         | ```[assembly: Nuget(Summary = "Package summary")]```
+releaseNotes    | ```[assembly: Nuget(ReleaseNotes = "Package release notes")]```
+copyright       | ```[assembly: Nuget(Copyright = "Package copyright")]```
+language        | ```[assembly: Nuget(Language = "Package language")]```
