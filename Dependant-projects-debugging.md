@@ -16,6 +16,57 @@ So flow will be:
 
 Of course after successful check you will need to follow main development flow but only once.
 
+# How to use
+First define 
+```csharp
+[assembly: NugetDebugSubstitution(configurationFilePath: null, generateTemplateFile: true)]
+```
+
+This adaptation instruct engine to substitute dependant solution which specified in configuration file. By default configuration file placed in solution folder with name **NuGet.Debug.config**.
+
+# Configuration file structure
+
+## Scheme
+
+```xml
+<xs:schema attributeFormDefault="unqualified" elementFormDefault="qualified" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+
+  <xs:complexType name="solutionType">
+    <xs:simpleContent>
+      <xs:extension base="xs:string">
+        <xs:attribute type="xs:string" name="dir" use="required"/>
+      </xs:extension>
+    </xs:simpleContent>
+  </xs:complexType>
+  
+  <xs:complexType name="packageType">
+    <xs:sequence>
+      <xs:element type="solutionType" name="solution" maxOccurs="unbounded" minOccurs="0"/>
+    </xs:sequence>
+    <xs:attribute type="xs:string" name="id" use="required"/>
+  </xs:complexType>
+  
+  <xs:complexType name="configurationType">
+    <xs:sequence>
+      <xs:element type="packageType" name="package" maxOccurs="unbounded" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+  
+  <xs:element name="configuration" type="configurationType"/>
+  
+</xs:schema>
+```
+## Example
+
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<configuration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <package id="PackageID">
+    <solution dir="c:\projects\solution\" />
+  </package>
+</configuration>
+```
+
 # Possible issues
 Make sure your project references inside ```*.csproj``` file does not contains concrete assembly version
 ```
