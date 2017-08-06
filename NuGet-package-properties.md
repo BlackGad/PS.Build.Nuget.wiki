@@ -8,7 +8,7 @@ Property         | Attribute
 **description**  | ```[assembly: Nuget(Description = "Package description")]```
 **authors**      | ```[assembly: NugetAuthor("Owner name", isOwner: false)]```
 title            | ```[assembly: Nuget(Title = "Package title")]```
-owners           | ```[assembly: NugetOwner("Owner name")]``` or ```[assembly: NugetAuthor("Owner name", isOwner: true)]```
+owners           | ```[assembly: NugetOwner("Owner name")]``` <br> ```[assembly: NugetAuthor("Owner name", isOwner: true)]```
 projectUrl       | ```[assembly: Nuget(ProjectUrl = "https://url.com")]```
 licenseUrl       | ```[assembly: Nuget(LicenseUrl = "https://url.com/license.txt")]```
 iconUrl          | ```[assembly: Nuget(IconUrl = "https://url.com/icon.ico")]```
@@ -22,4 +22,4 @@ tags             | ```[assembly: Nuget(Tags = "Package language")]```
 serviceable      | ```[assembly: Nuget(Serviceable = true)]```
 minClientVersion | ```[assembly: Nuget(MinClientVersion = "3.0")]```
 packageTypes     | **Not supported yet**
-dependencies     | ```[assembly: NugetPackageDependency("DependencyPackageID", "[1.0,)", "net452")]``` or ```[assembly: NugetPackageDependenciesFromConfiguration(AllDependenciesForAnyFramework = true)]``` and ```[assembly: NugetPackageDependenciesFilter("DependencyPackageIDMask*")]```
+dependencies     | ```[assembly: NugetPackageDependency("DependencyPackageID", "[1.0,)", "net452")]``` <br> ```[assembly: NugetPackageDependenciesFromConfiguration(AllDependenciesForAnyFramework = true)]``` <br> ```[assembly: NugetPackageDependenciesFilter("DependencyPackageIDMask*")]```
